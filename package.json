@@ -4,7 +4,8 @@
 	"description": "",
 	"main": "index.js",
 	"scripts": {
-		"build": "ncc build -o bin src/index.js"
+		"build": "ncc build -o bin src/index.js",
+		"test": "ncc build -o .test-build src/index.js && node --test tests/action.test.cjs"
 	},
 	"dependencies": {
 		"@actions/core": "^1.10.0",
